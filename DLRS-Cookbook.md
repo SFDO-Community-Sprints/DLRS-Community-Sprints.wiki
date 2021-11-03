@@ -32,9 +32,7 @@ You are going to actually set two timings for this rollup:
 - Create a version for LAST YEAR.
 - Unpaid payment records, so you can see outstanding balance.
 
-**Contributor**
-
-Jared Henning, [Salesforce.com](https://salesforce.com)
+**Contributor** Jared Henning, [Salesforce.com](https://salesforce.com)
 
 # Contact
 ## Contact: First Appeal
@@ -65,9 +63,7 @@ Since this is unlikely to be urgent and would not change after creation, this ro
 **Variations**
 - Identify the campaign for a contact’s most recent gift (change Action to Last)
 
-**Contributor**
-
-Amanda Styles, [Traction on Demand](https://www.tractionondemand.com)
+**Contributor** Amanda Styles, [Traction on Demand](https://www.tractionondemand.com)
 
 # Account
 ## Account: First Event Purchased Date
@@ -101,9 +97,7 @@ I set this to run as Scheduled, every morning at 5am.  There are a lot of trigg
 - Run this with Process Builder when the Ticket Order Item is updated, so you don’t need a child trigger, but I think scheduled mode is just fine.
 - Rollup on `Contact` instead of `Account`.  Substitute the parent object with Contact, and adjust the relationship and target fields.
 
-**Contributor**
-
-Caroline Renard, [Data Geeks Lab.](https://www.datageekslab.com)
+**Contributor** Caroline Renard, [Data Geeks Lab.](https://www.datageekslab.com)
 
 # Custom Object
 ## Calculate Grade Point Average (GPA)
@@ -133,6 +127,4 @@ Realtime.
 
 **Variations**
 
-**Contributor**
-
-Michael Kolodner, [Kolodner.com](https://kolodner.com)
+**Contributor** Michael Kolodner, [Kolodner.com](https://kolodner.com)
