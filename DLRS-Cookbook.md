@@ -94,7 +94,6 @@ I set this to run as Process Builder, scheduled every morning at 5am.  There ar
 
 **Variations**
 - The Last (or Most Recent) Event Purchased Date - same thing, only with a `Max` action and a different target field.
-- Run this with Process Builder when the Ticket Order Item is updated, so you don’t need a child trigger, but I think scheduled mode is just fine.
 - Rollup on `Contact` instead of `Account`.  Substitute the parent object with Contact, and adjust the relationship and target fields.
 
 **Contributor** Caroline Renard, [Data Geeks Lab.](https://www.datageekslab.com)
