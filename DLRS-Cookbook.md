@@ -1,11 +1,13 @@
+# Opportunity
 
-
-# Opportunity: Sum of Paid Payments This Financial Year
+## Opportunity: Sum of Paid Payments This Financial Year
 
 **Description**
+
 > Rollup all child payment records for an Opportunity if the Payment Status is "Paid" and the Payment Date falls in the current fiscal year.
 
 **Objects, Fields, Relationships**
+
 This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesforce.org/nonprofit/nonprofit-success-pack-new/), which has a child object of Opportunity called Payment (`npe01__OppPayment__c`). There can be multiple payments before an opportunity moves into a fully paid status. The Opportunity field on Payment (`npe01__Opportunity__c`) is the lookup to Opportunity. Payments each have their own Payment Date field (`npe01__Payment_Date__c`) and a checkbox to indicate that they are paid (`npe01__Paid__c`). While this uses NPSP objects and fields as examples, the idea of multiple payments on an opportunity is applicable in many organizations.
 
 | Fields | Description |
@@ -20,6 +22,7 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 | Aggregate Field (on the parent object for total) | `Payments_This_Year__c` |
 
 **When to Run**
+
 You are going to actually set two timings for this rollup:
 1. Set it to realtime to update as soon as a payment is marked as paid.
 2. Also click Schedule Full Calculate (at the top) and have all records recalculated once per month (on the first of the month) so that the relative date filter about the year is kept up to date.
@@ -30,14 +33,18 @@ You are going to actually set two timings for this rollup:
 - Unpaid payment records, so you can see outstanding balance.
 
 **Contributor**
+
 Jared Henning, [Salesforce.com](https://salesforce.com)
 
-# Contact: First Appeal
+# Contact
+## Contact: First Appeal
 
 **Description**
+
 > Identifies the campaign of a contact's first gift.
 
 **Objects, Fields, Relationships**
+
 This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesforce.org/nonprofit/nonprofit-success-pack-new/), which has a primary campaign source and a primary contact on each opportunity.
 
 | Fields | Description |
@@ -52,22 +59,27 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 | Aggregate Field (on the parent object for total) | `First_Appeal__c` |
 
 **When to Run**
+
 Since this is unlikely to be urgent and would not change after creation, this roll-up is a good fit for an incremental schedule.
 
 **Variations**
 - Identify the campaign for a contact’s most recent gift (change Action to Last)
 
 **Contributor**
+
 Amanda Styles, [Traction on Demand](https://www.tractionondemand.com)
 
-# Account: First Event Purchased Date
+# Account
+## Account: First Event Purchased Date
 
 **Description**
+
 > Rolls up the date of the first event that someone in a household has purchased a ticket for.  The ticket record must be active, and the amount paid for the ticket must be greater than $0.
 > 
 >This version is specifically for _PatronManager_ users, and summarizes custom Ticket Order Item records, but you could use it for any custom objects that represent tickets or registrations.
 
 **Objects, Fields, Relationships**
+
 | Fields | Description |
 | ------- | -------- |
 | Parent Object | `Account` |
@@ -81,6 +93,7 @@ Amanda Styles, [Traction on Demand](https://www.tractionondemand.com)
 | Aggregate Result Field (on the parent object for total) |  `DLRS_First_Purchased_Event_Date__c` |
 
 **When to Run**
+
 I set this to run as Scheduled, every morning at 5am.  There are a lot of triggers running in the package when someone buys a ticket, so I didn’t want to add another to the mix.  It seems to be fine to have this field updated once a day, as it is mostly used in annual reports.
 
 **Variations**
@@ -89,15 +102,18 @@ I set this to run as Scheduled, every morning at 5am.  There are a lot of trigg
 - Rollup on `Contact` instead of `Account`.  Substitute the parent object with Contact, and adjust the relationship and target fields.
 
 **Contributor**
+
 Caroline Renard, [Data Geeks Lab.](https://www.datageekslab.com)
 
-
-# Calculate Grade Point Average (GPA)
+# Custom Object
+## Calculate Grade Point Average (GPA)
 
 **Description**
+
 > Count all grades and average them to determine Grade Point Average (GPA) for core classes. We only want to calculate the GPA for core academic courses (Math and English).
 
 **Objects, Fields, Relationships**
+
 The School Report Card object has a child object, Grade. The field `GPA_Pts__c` is a formula that translates a letter grade into points on a 4-point GPA scale (leaving pass/fail grades blank). Grades also have a field `Course_Type__c` that is a picklist to choose English, Math, Art, etc. The field `Interim_Final__c` tells us if this is a final grade or an interim report.
 
 | Fields | Description |
@@ -112,9 +128,11 @@ The School Report Card object has a child object, Grade. The field `GPA_Pts__c` 
 | Aggregate Field (on the parent object for total) | `DLRS_CoreGPA__c` |
 
 **When to Run**
+
 Realtime.
 
 **Variations**
 
 **Contributor**
+
 Michael Kolodner, [Kolodner.com](https://kolodner.com)
