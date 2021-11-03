@@ -90,7 +90,7 @@ Since this is unlikely to be urgent and would not change after creation, this ro
 
 **When to Run**
 
-I set this to run as Scheduled, every morning at 5am.  There are a lot of triggers running in the package when someone buys a ticket, so I didn’t want to add another to the mix.  It seems to be fine to have this field updated once a day, as it is mostly used in annual reports.
+I set this to run as Process Builder, scheduled every morning at 5am.  There are a lot of triggers running in the package when someone buys a ticket, so I did not deploy the child trigger for DLRS.  It seems to be fine to have this field updated once a day, as it is mostly used in annual reports.
 
 **Variations**
 - The Last (or Most Recent) Event Purchased Date - same thing, only with a `Max` action and a different target field.
