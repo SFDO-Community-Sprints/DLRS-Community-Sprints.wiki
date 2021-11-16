@@ -30,7 +30,7 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 
 - Unpaid payment records, so you can see outstanding balance.
 
-**Contributed by** Jared Henning, [Salesforce.com]([https://salesforce.com](https://salesforce.com/))
+**Contributed by** Jared Henning, [Salesforce.com](https://salesforce.com/)
 
 # Opportunity: List GAU Allocations
 
@@ -59,4 +59,4 @@ You’ll require a custom formula text field built on `npsp__Allocation__c` to d
 
 This rollup requires test code to function correctly.
 
-**Contributed by** Rachel Sinex, Pedal Lucid
+**Contributed by** Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/)
