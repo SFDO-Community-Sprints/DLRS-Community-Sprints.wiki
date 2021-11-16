@@ -1,6 +1,4 @@
-# Campaigns, Registrations, Applications
-
-## Contact: Campaign of First Donation
+# Contact: Campaign of First Donation
 
 **Description**
 
@@ -35,7 +33,7 @@ As currently written, you’d see the Campaign Id rather than the name in the re
 
 Amanda Styles, Traction on Demand
 
-## Account: First Event Purchased Date
+# Account: First Event Purchased Date
 
 **Description**
 
