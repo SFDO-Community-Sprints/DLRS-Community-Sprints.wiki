@@ -27,6 +27,4 @@
 
 - In SQL Query: replace "resume" with any appropriate text and potentially move/remove the % symbols.
 
-**Contributor**
-
-Jon LaRosa (LaRosa Consulting)
+**Contributed by** Jon LaRosa, LaRosa Consulting
