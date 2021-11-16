@@ -40,7 +40,7 @@ Often rollup summaries come in pairs, or groups:  for example, if you calculate 
 
 Please share your culinary creations!  We hope to keep adding to this resource, so please send us your feedback and let us know if you have new recipe ideas. You’ll find us in the [DLRS Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F9300000009O5pCAE?tab=discussion)
 
-## How to read our template
+# How to read our template
 
 - **Page:** We’ve grouped similar recipes together on separate pages.  A page will be either a topic, a package or a parent object.
 
@@ -78,7 +78,7 @@ Please share your culinary creations!  We hope to keep adding to this resource, 
 
 - **See also:** Links to similar recipes elsewhere in the cookbook.
 
-## Credits
+### Credits
 
 Thanks to the top chefs/editing team for their time and commitment to this project: especially Michael Kolodner, Jodi Nemster-Abrahams, Caroline Renard, Rachel Sinex, and Amanda Styles.
 
