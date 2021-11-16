@@ -40,7 +40,7 @@ Often rollup summaries come in pairs, or groups:  for example, if you calculate 
 
 Please share your culinary creations!  We hope to keep adding to this resource, so please send us your feedback and let us know if you have new recipe ideas. You’ll find us in the [DLRS Trailblazer Community group](https://trailhead.salesforce.com/trailblazer-community/groups/0F9300000009O5pCAE?tab=discussion)
 
-# How to read our template
+# How to Read our Template
 
 - **Page:** We’ve grouped similar recipes together on separate pages.  A page will be either a topic, a package or a parent object.
 
@@ -56,11 +56,11 @@ Please share your culinary creations!  We hope to keep adding to this resource, 
 
 - **Relationship Field:** The (lookup) field that links the two objects.
 
-- **Relationship Criteria (SOQL Query):** The criteria that you’ll use on the child object records to only use some of them in your calculation.
+- **Relationship Criteria (SOQL Query):** The criteria that you’ll use on the child object records to use only some of them in your calculation.
 
 - **Relationship Criteria Fields:** The fields included in the criteria. If you list them here, it helps the rollup summary calculation to run a bit faster (it’s like drawing attention to them).
 
-- **Field to Aggregate:** The field that you are counting or totalling in your calculation. For a straightforward count, you’ll use the record Id.
+- **Field to Aggregate:** The field that you are counting or totaling in your calculation. For a straightforward count, you’ll use the record Id.
 
 - **Field to Order By:** When calculating a first or last value, or concatenating several values, you’ll need to tell the rollup summary the order in which to review the records (example: Close Date or Created Date).
 
@@ -70,9 +70,9 @@ Please share your culinary creations!  We hope to keep adding to this resource, 
 
 - **Calculation Mode:** Options are: Realtime, Scheduled, Process Builder, Developer (see the Consider schedules and triggers to determine “doneness” section for more details)
 
-- **Schedule vs Child Trigger Detail:** Refers to the actions to deploy the Child Trigger or use the Schedule Full Calculate option (see the Consider schedules and triggers to determine “doneness” section for more details)
+- **Schedule vs Child Trigger:** Refers to the actions to deploy the Child Trigger or use the Schedule Full Calculate option (see the Consider schedules and triggers to determine “doneness” section for more details)
 
-- **Any test code or other preparations needed:** Gives you more information about ingredients, or if you need test code to avoid rollup errors
+- **Preparation:** Gives you more information about the ingredients, or if you need test code to avoid rollup errors.
 
 - **Variations:** Ways that you can adjust the recipe to get other similar results (example: get the last or most recent date of an event as well as the first date).
 
