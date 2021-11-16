@@ -29,7 +29,7 @@ As currently written, you’d see the Campaign Id rather than the name in the re
 
 - Show the first or last Campaign on Account instead, using Account as the relationship field.
 
-**Contributor** Amanda Styles, Traction on Demand
+**Contributed by** Amanda Styles, Traction on Demand
 
 # Account: First Event Purchased Date
 
@@ -63,4 +63,4 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 
 - Rollup on `Contact` instead of `Account`.  Substitute the parent object with Contact, and adjust the relationship and target fields.
 
-**Contributor** Caroline Renard, [Data Geeks Lab.](https://www.datageekslab.com)
+**Contributed by** Caroline Renard, [Data Geeks Lab.](https://www.datageekslab.com)
