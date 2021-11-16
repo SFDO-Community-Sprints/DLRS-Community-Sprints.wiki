@@ -52,4 +52,4 @@
 
 - For the sum of dollars awarded, change the Field to Aggregate to: `outfunds__Awarded_Amount__c`
 
-**Contributed by** Sheri Gurock, [The Beker Foundation] (https://thebekerfoundation.org/)
+**Contributed by** Sheri Gurock,[The Beker Foundation](https://thebekerfoundation.org/)
