@@ -24,7 +24,7 @@
 
 - For a count of awarded applications only, add a criteria of Funding Request Status = Awarded.
 
-**Contributed by** Serkan Bilgi, Traction on Demand
+**Contributed by** Serkan Bilgi, [Traction on Demand](https://www.tractionondemand.com/)
 
 # FundingProgram: Sum of Recommended Amount
 
@@ -52,4 +52,4 @@
 
 - For the sum of dollars awarded, change the Field to Aggregate to: `outfunds__Awarded_Amount__c`
 
-**Contributed by** Sheri Gurock, Beker Foundation
+**Contributed by** Sheri Gurock, [The Beker Foundation] (https://thebekerfoundation.org/)
