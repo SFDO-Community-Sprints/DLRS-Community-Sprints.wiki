@@ -1,4 +1,3 @@
-
 # How to Use This Cookbook
 
 ## Read the whole recipe
