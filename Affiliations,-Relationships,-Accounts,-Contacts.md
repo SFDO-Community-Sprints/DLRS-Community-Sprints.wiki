@@ -1,6 +1,4 @@
-# Affiliations, Relationships, Accounts, Contacts
-
-## Contact: Count Current Board Member Affiliation
+# Contact: Count Current Board Member Affiliation
 
 **Description**
 
