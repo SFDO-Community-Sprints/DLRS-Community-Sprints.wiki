@@ -12,7 +12,7 @@
 | Child Object | `Funding Request` |
 | Relationship Field | `outfunds__FundingProgram__c` |
 | Relationship Criteria | `Funding Request Status NOT Draft or Withdrawn` |
-| Relationship Field | `Funding_Request_Status__c` |
+| Relationship Criteria Fields | `Funding_Request_Status__c` |
 | Field to Aggregate | `Id` |
 | Field to Order By | n/a |
 | Aggregate Operation | `Count` |
@@ -42,6 +42,7 @@ Serkan Bilgi, Traction on Demand
 | Child Object | `outfunds__Funding_Request__c` |
 | Relationship Field | `outfunds__FundingProgram__c` |
 | Relationship Criteria | `outfunds__Recommended_Amount__c>0` |
+| Relationship Criteria Fields | `outfunds__Recommended_Amount__c` |
 | Field to Aggregate | `outfunds__Recommended_Amount__c` |
 | Field to Order By | n/a |
 | Aggregate Operation | `Sum` |
