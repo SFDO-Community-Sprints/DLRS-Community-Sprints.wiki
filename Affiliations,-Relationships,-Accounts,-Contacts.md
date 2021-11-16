@@ -29,6 +29,4 @@ Use different roles for the rollup, such as sponsor. If you only want to rollup 
 
 You could also have a checkbox formula field on the contact object for easy reporting. If the rollup value >=1, then the checkbox is checked (true), meaning they are a board member. If the rollup is 0, then the checkbox is unchecked (false).
 
-**Contributor**
-
-Hua Ping Tan - Belmar Consulting Group
+**Contributed by** Hua Ping Tan, Belmar Consulting Group
