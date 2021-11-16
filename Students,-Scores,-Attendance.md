@@ -28,4 +28,4 @@ No special preparation required.  `N_Fiscal_Years_Ago` is a formula field that d
 
 Additional versions of this roll-up can be configured to show a count of applications last year, two years ago, etc.
 
-**Contributed by** Michael Kolodner, Kolodner.com for client: The Academy Group
+**Contributed by** Michael Kolodner, [Kolodner.com LLC](https://kolodner.com/) for client: [The Academy Group](https://theacademygroup.com/)
