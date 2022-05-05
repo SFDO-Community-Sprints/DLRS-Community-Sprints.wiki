@@ -68,8 +68,7 @@
 | Child Object | `outfunds__Funding_Request__c` |
 | Relationship Field |`Account__c` |
 | Relationship Criteria (SOQL Query) |`outfunds__Recommended_Amount__c > 0 OR outfunds__Awarded_Amount__c > 0` |
-| Relationship Criteria Fields | `outfunds__Recommended_Amount__c, 
-outfunds__Awarded_Amount__c` |
+| Relationship Criteria Fields | `outfunds__Recommended_Amount__c, outfunds__Awarded_Amount__c` |
 | Field to Aggregate |`outfunds__Awarded_Amount__c` |
 | Order By Field | n/a |
 | Aggregate Operation | `SUM` |
