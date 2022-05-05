@@ -17,8 +17,8 @@
 | Field to Order By | n/a |
 | Aggregate Operation | `COUNT` |
 | Aggregate Result Field | `DLRS_Applications_This_Year__c` |
-| Calculation Mode | Scheduled |
-| Schedule vs Child Trigger |  Deploy the Child Trigger, and also set using the DLRS scheduler to recalculate monthly (to keep the relative date up-to-date.) |
+| Calculation Mode | `Scheduled` |
+| Schedule vs Child Trigger |  `Deploy the Child Trigger, and also set using the DLRS scheduler to recalculate monthly (to keep the relative date up-to-date)` |
 
 **Preparation**
 
