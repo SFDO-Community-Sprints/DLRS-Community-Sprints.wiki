@@ -78,8 +78,8 @@
 
 **Variations:**
 
-Use the sum of Requested Amount to show how much an organization has applied for, as well as how much they’ve been awarded (in this case, the SOQL query would be: outfunds__Requested_Amount__c > 0 AND outfunds__Awarded_Amount__c = 0)
-Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
+- Use the sum of Requested Amount to show how much an organization has applied for, as well as how much they’ve been awarded (in this case, the SOQL query would be: outfunds__Requested_Amount__c > 0 AND outfunds__Awarded_Amount__c = 0)
+- Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
 
 **Contributor:**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
@@ -106,8 +106,8 @@ Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
 **Variations:**
 
-Use MIN as the Aggregate to show the smallest grant.
-Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
+- Use MIN as the Aggregate to show the smallest grant.
+- Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
 
 **Contributor:**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
@@ -134,9 +134,9 @@ Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
 **Variations:**
 
-Use MIN as the Aggregate to show the date of the first grant.
-Use Application Date instead of Awarded Date to show when an organization first or most recently applied for a grant.
-Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
+- Use MIN as the Aggregate to show the date of the first grant.
+- Use Application Date instead of Awarded Date to show when an organization first or most recently applied for a grant.
+- Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
 
 **Contributor:**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
