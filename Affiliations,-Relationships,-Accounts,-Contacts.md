@@ -35,7 +35,7 @@ You could also have a checkbox formula field on the contact object for easy repo
 
 **Description**
 
-> Count the number of AccountContactRelation records for a particular contact to be able to see if that person is related to more than one Account. This rollup uses the Relate Contacts to Multiple Accounts feature (https://help.salesforce.com/s/articleView?id=sf.shared_contacts_overview.htm&type=5). 
+> Count the number of AccountContactRelation records for a particular contact to be able to see if that person is related to more than one Account. This rollup uses the [Relate Contacts to Multiple Accounts feature](https://help.salesforce.com/s/articleView?id=sf.shared_contacts_overview.htm&type=5) 
 
 **Objects, Fields, Relationships**
 
@@ -43,15 +43,15 @@ You could also have a checkbox formula field on the contact object for easy repo
 | ------- | -------- |
 | Parent Object | `Contact` |
 | Child Object | `AccountContactRelation` |
-| Relationship Field |`ContactId` |
-| Relationship Criteria (SOQL Query) |`n/a` |
-| Relationship Criteria Fields | `n/a` |
+| Relationship Field | `ContactId` |
+| Relationship Criteria (SOQL Query) | n/a  |
+| Relationship Criteria Fields |  n/a  |
 | Field to Aggregate |`Id` |
 | Order By Field | n/a |
-| Aggregate Operation | `COUNT` |
-| Aggregate Result Field |  `Count_of_Relationships__c` |
-| Calculation Mode | `Realtime`
-| Schedule vs Child Trigger | Child Trigger deployed.
+| Aggregate Operation |`COUNT` |
+| Aggregate Result Field |`Count_of_Relationships__c` |
+| Calculation Mode |`Realtime`
+| Schedule vs Child Trigger | `Child Trigger deployed`
 
 **Any test code or other preparations needed:**
 It took me a little while to realize the field I needed to summarize was Id. Normally for the Count function with DLRS I summarize “Name” but AccountContactRelation doesn’t have a name field!
@@ -71,8 +71,8 @@ Sarah Pilzer, [Country Dance & Song Society](https://www.cdss.org/)
 | Parent Object | `Account` |
 | Child Object | `Contact` |
 | Relationship Field |`Account` |
-| Relationship Criteria (SOQL Query) |`n/a` |
-| Relationship Criteria Fields | `n/a` |
+| Relationship Criteria (SOQL Query) | n/a |
+| Relationship Criteria Fields | n/a |
 | Field to Aggregate |`Id` |
 | Order By Field | n/a |
 | Aggregate Operation | `COUNT` |
@@ -86,14 +86,14 @@ Michael Kolodner, for client: [Clean Air Council](https://cleanair.org/)
 # Account: Address Type Count
 **Description**
 
-> Counts the number of Address Types associated with an Account.  We use the Address Type field to indicate specific purposes for addresses, including Acknowledgements, Direct Mail, and Event Invitations. This rollup counts how many addresses have a specific type value, to check that the value exists.
+> Counts the number of Address Types associated with an Account.  We use the Address Type field to indicate specific purposes for addresses, including Acknowledgements, Direct Mail, and Event Invitations. This rollup counts how many addresses have a specific type value, 'Direct Mail' in this case, to check that the value exists.
 
 | Fields | Description |
 | ------- | -------- |
 | Parent Object | `Account` |
 | Child Object | `npsp__Address__c` |
 | Relationship Field |`npsp__Household_Account__c` |
-| Relationship Criteria (SOQL Query) |`npsp__Address_Type__c = ‘Direct Mail’, etc` |
+| Relationship Criteria (SOQL Query) |`npsp__Address_Type__c = ‘Direct Mail’` |
 | Relationship Criteria Fields | `npsp__Address_Type__c` |
 | Field to Aggregate |`Id` |
 | Order By Field | n/a |
