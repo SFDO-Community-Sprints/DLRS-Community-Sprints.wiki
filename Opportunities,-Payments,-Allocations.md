@@ -60,3 +60,53 @@ You’ll require a custom formula text field built on `npsp__Allocation__c` to d
 This rollup requires test code to function correctly.
 
 **Contributed by** Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/)
+
+# Contact: Sum of won Tribute Gifts
+**Description**
+
+> Calculate the total amount of won tribute gifts received in honor of a Contact.  Note that the relationship between the objects here is via the Honoree Contact lookup (which is an NPSP package field), not the Primary Contact.
+
+| Fields | Description |
+| ------- | -------- |
+| Parent Object | `Contact` |
+| Child Object | `Opportunity` |
+| Relationship Field |`npsp__Honoree_Contact__c` |
+| Relationship Criteria (SOQL Query) |`npsp_Tribute_Type__c != null AND isWon = True` |
+| Relationship Criteria Fields | `npsp_Tribute_Type__c, isWon` |
+| Field to Aggregate |`Amount` |
+| Order By Field | n/a |
+| Aggregate Operation | `SUM` |
+| Aggregate Result Field |  `Sum_of_Tribute_Gifts__c` |
+| Calculation Mode | `Realtime`
+| Schedule vs Child Trigger | `Child Trigger deployed`
+
+**Contributed By**
+Amanda Styles, [Traction on Demand](https://www.tractionondemand.com/)
+
+
+# Contact: Current Active Recurring Donations
+**Description**
+
+> Shows whether or not this contact has 1 or more currently active recurring donations (uses the NPSP Recurring Donations custom object).
+
+| Fields | Description |
+| ------- | -------- |
+| Parent Object | `Contact` |
+| Child Object | `npe03__Recurring_Donation__c` |
+| Relationship Field |`npe03__Contact__c` |
+| Relationship Criteria (SOQL Query) |`npsp__Status__c=’Active’` |
+| Relationship Criteria Fields | `npsp__Status__c` |
+| Field to Aggregate |`Name` |
+| Order By Field | n/a |
+| Aggregate Operation | `COUNT` |
+| Aggregate Result Field |  `Related_Active_Recurring_Donations__c` |
+| Calculation Mode | `Realtime`
+| Schedule vs Child Trigger | `Child Trigger deployed. Could also be scheduled to run nightly.`
+
+**Preparation**
+
+Because NPSP, I had to do some hunting for [test code in GitHub](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries/issues/490)
+
+**Contributed By**
+Marc Baizman, [Salesforce.com](https://www.salesforce.com/)
+
