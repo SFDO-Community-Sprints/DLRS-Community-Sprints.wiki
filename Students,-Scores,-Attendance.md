@@ -33,7 +33,8 @@ Additional versions of this roll-up can be configured to show a count of applica
 ## Contact: Current Traction Rec Membership Type
 
  **Description**
-Rolls up the Type of the current membership to the contact for easy access.  This is a part of a managed package called [Traction Rec](https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000FYE1kUAH&msclkid=5bfeec30cbe311ec88624bc25754db7d).
+
+> Rolls up the Type of the current membership to the contact for easy access.  This is a part of a managed package called [Traction Rec](https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000FYE1kUAH&msclkid=5bfeec30cbe311ec88624bc25754db7d).
 
 | Fields | Description |
 | ------- | -------- |
@@ -50,6 +51,7 @@ Rolls up the Type of the current membership to the contact for easy access.  Thi
 | Schedule vs Child Trigger | `Child Trigger deployed`
 
 **Variations**
+
 Membership Start Date (using a MAX operation) & Membership Status (using LAST, sorted by Start Date) are defined in similar ways.  
 
 **Contributed By**
