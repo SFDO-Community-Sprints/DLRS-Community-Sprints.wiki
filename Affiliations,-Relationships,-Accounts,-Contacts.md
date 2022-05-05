@@ -25,9 +25,9 @@ Customize `npe5__Role__c` (Role on Affiliation) to include Board Member or any o
 
 **Variations**
 
-Use different roles for the rollup, such as sponsor. If you only want to rollup the role from the Contact’s Primary Affiliation, you can add “AND npe5__Primary__c=TRUE” to the Relationship Criteria SOQL query.
+- Use different roles for the rollup, such as sponsor. If you only want to rollup the role from the Contact’s Primary Affiliation, you can add “AND npe5__Primary__c=TRUE” to the Relationship Criteria SOQL query.
 
-You could also have a checkbox formula field on the contact object for easy reporting. If the rollup value >=1, then the checkbox is checked (true), meaning they are a board member. If the rollup is 0, then the checkbox is unchecked (false).
+- You could also have a checkbox formula field on the contact object for easy reporting. If the rollup value >=1, then the checkbox is checked (true), meaning they are a board member. If the rollup is 0, then the checkbox is unchecked (false).
 
 **Contributed by** Hua Ping Tan, [Belmar Consulting Group](https://www.belmar.ca/)
 
@@ -54,6 +54,7 @@ You could also have a checkbox formula field on the contact object for easy repo
 | Schedule vs Child Trigger | `Child Trigger deployed`
 
 **Any test code or other preparations needed:**
+
 It took me a little while to realize the field I needed to summarize was Id. Normally for the Count function with DLRS I summarize “Name” but AccountContactRelation doesn’t have a name field!
 
 **Contributed By**
@@ -103,6 +104,7 @@ Michael Kolodner, for client: [Clean Air Council](https://cleanair.org/)
 | Schedule vs Child Trigger | `Run on a schedule`
 
 **Any test code or other preparations needed:**
+
 I think I would do an incremental scheduled batch if I did this again.
 
 **Contributed By**
