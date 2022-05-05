@@ -30,3 +30,81 @@ Use different roles for the rollup, such as sponsor. If you only want to rollup 
 You could also have a checkbox formula field on the contact object for easy reporting. If the rollup value >=1, then the checkbox is checked (true), meaning they are a board member. If the rollup is 0, then the checkbox is unchecked (false).
 
 **Contributed by** Hua Ping Tan, [Belmar Consulting Group](https://www.belmar.ca/)
+
+# Contact: Count Relationships to Accounts
+
+**Description**
+
+> Count the number of AccountContactRelation records for a particular contact to be able to see if that person is related to more than one Account. This rollup uses the Relate Contacts to Multiple Accounts feature (https://help.salesforce.com/s/articleView?id=sf.shared_contacts_overview.htm&type=5). 
+
+**Objects, Fields, Relationships**
+
+| Fields | Description |
+| ------- | -------- |
+| Parent Object | `Contact` |
+| Child Object | `AccountContactRelation` |
+| Relationship Field |`ContactId` |
+| Relationship Criteria (SOQL Query) |`n/a` |
+| Relationship Criteria Fields | `n/a` |
+| Field to Aggregate |`Id` |
+| Order By Field | n/a |
+| Aggregate Operation | `COUNT` |
+| Aggregate Result Field |  `Count_of_Relationships__c` |
+| Calculation Mode | `Realtime`
+| Schedule vs Child Trigger | Child Trigger deployed.
+
+**Any test code or other preparations needed:**
+It took me a little while to realize the field I needed to summarize was Id. Normally for the Count function with DLRS I summarize “Name” but AccountContactRelation doesn’t have a name field!
+
+**Contributed By**
+Sarah Pilzer, [Country Dance & Song Society](https://www.cdss.org/)
+
+
+# Account: Count Number of Contacts
+
+**Description**
+
+> Count number of Contacts associated with an Account.
+
+| Fields | Description |
+| ------- | -------- |
+| Parent Object | `Account` |
+| Child Object | `Contact` |
+| Relationship Field |`Account` |
+| Relationship Criteria (SOQL Query) |`n/a` |
+| Relationship Criteria Fields | `n/a` |
+| Field to Aggregate |`Id` |
+| Order By Field | n/a |
+| Aggregate Operation | `COUNT` |
+| Aggregate Result Field |  `Count_of_Contacts__c` |
+| Calculation Mode | `Realtime`
+| Schedule vs Child Trigger | `Child Trigger deployed`
+
+**Contributed By**
+Michael Kolodner, for client: [Clean Air Council](https://cleanair.org/)
+
+# Account: Address Type Count
+**Description**
+
+> Counts the number of Address Types associated with an Account.  We use the Address Type field to indicate specific purposes for addresses, including Acknowledgements, Direct Mail, and Event Invitations. This rollup counts how many addresses have a specific type value, to check that the value exists.
+
+| Fields | Description |
+| ------- | -------- |
+| Parent Object | `Account` |
+| Child Object | `npsp__Address__c` |
+| Relationship Field |`npsp__Household_Account__c` |
+| Relationship Criteria (SOQL Query) |`npsp__Address_Type__c = ‘Direct Mail’, etc` |
+| Relationship Criteria Fields | `npsp__Address_Type__c` |
+| Field to Aggregate |`Id` |
+| Order By Field | n/a |
+| Aggregate Operation | `COUNT` |
+| Aggregate Result Field |  `Count_of_DirectMail Address__c` |
+| Calculation Mode | `Scheduled`
+| Schedule vs Child Trigger | `Run on a schedule`
+
+**Any test code or other preparations needed:**
+I think I would do an incremental scheduled batch if I did this again.
+
+**Contributed By**
+Amanda Styles, [Traction on Demand](https://www.tractionondemand.com/)
+
