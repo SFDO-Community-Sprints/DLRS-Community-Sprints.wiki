@@ -54,7 +54,7 @@
 
 **Contributed by** Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
-## Account: Sum of Awarded Grants
+# Account: Sum of Awarded Grants
 
 **Description:**
 
@@ -85,7 +85,7 @@ Substitute Applying Organization with Applying Contact to show the same summarie
 **Contributor:**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
-## Account: Largest Grant Received
+# Account: Largest Grant Received
 
 **Description:**
 
@@ -113,7 +113,7 @@ Substitute Applying Organization with Applying Contact to show the same summarie
 **Contributor:**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
-## Account: Last Grant Received
+# Account: Last Grant Received
 
 **Description:**
 
