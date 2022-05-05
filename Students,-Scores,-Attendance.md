@@ -30,7 +30,7 @@ Additional versions of this roll-up can be configured to show a count of applica
 
 **Contributed by** Michael Kolodner, [Kolodner.com LLC](https://kolodner.com/) for client: [The Academy Group](https://theacademygroup.com/)
 
-## Contact: Current Traction Rec Membership Type
+# Contact: Current Traction Rec Membership Type
 
  **Description**
 
@@ -57,7 +57,7 @@ Membership Start Date (using a MAX operation) & Membership Status (using LAST, s
 **Contributed By**
 John McInnes, [Traction Rec, Uncommon Purpose](http://www.uncommonpurpose.com)
 
-## Contact: Authorized Pickup Contacts
+# Contact: Authorized Pickup Contacts
 
 **Description:**
 
