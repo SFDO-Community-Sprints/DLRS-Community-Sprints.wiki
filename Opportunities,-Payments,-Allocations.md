@@ -36,7 +36,7 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 
 **Description**
 
-> Displays a concatenated list of the General Accounting Unit names from related GAU allocation records in a single field.  GAU Allocations are a feature of the NPSP, and there can be multiple Allocations on a single Opportunity.
+> Displays a concatenated list of the General Accounting Unit names from related GAU allocation records in a single field.  GAU Allocations are a feature of the NPSP, and there can be multiple Allocations on a single Opportunity. The concatenated field allows us to display the value in the related lists and see at a glance how a donor might restrict their giving.
 
 **Objects, Fields, Relationships**
 
@@ -47,7 +47,7 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 | Relationship Field | `npsp__Opportunity__c` |
 | Relationship Criteria | None |
 | Field to Aggregate | `General_Accounting_Unit_Name__c` |
-| Field to Order By | N/A |
+| Field to Order By | `npsp__Amount__c DESC, npsp__Percent__c DESC` |
 | Aggregate Operation | `Concatenate Distinct` |
 | Aggregate Result Field | `DLRS_GAU_Allocations_List__c` |
 | Calculation Mode | Realtime |
@@ -59,7 +59,11 @@ You’ll require a custom formula text field built on `npsp__Allocation__c` to d
 
 This rollup requires test code to function correctly.
 
-**Contributed by** Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/)
+Can also be run on a schedule.
+
+**Contributed by** 
+Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/)
+Maida Rider, [Jesuit Refugee Service](https://jrsusa.org/)
 
 # Contact: Sum of won Tribute Gifts
 **Description**
