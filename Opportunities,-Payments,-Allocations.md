@@ -62,8 +62,7 @@ This rollup requires test code to function correctly.
 Can also be run on a schedule.
 
 **Contributed by** 
-Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/)
-Maida Rider, [Jesuit Refugee Service](https://jrsusa.org/)
+Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/) and Maida Rider, [Jesuit Refugee Service](https://jrsusa.org/)
 
 # Contact: Sum of won Tribute Gifts
 **Description**
