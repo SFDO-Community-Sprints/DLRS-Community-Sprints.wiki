@@ -52,7 +52,7 @@ Michael Kolodner, [Kolodner.com](https://kolodner.com/)
 
 **Preparation**
 
-As currently written, you’d see the Campaign Id rather than the name in the result field, so you might want to create an additional text formula field on Opportunity to show the Campaign Name, and aggregate that field instead. (You can display this field in related lists, and use as an email merge field too, so it’s helpful to have anyway!)
+> As currently written, you’d see the Campaign Id rather than the name in the result field, so you might want to create an additional text formula field on Opportunity to show the Campaign Name, and aggregate that field instead. (You can display this field in related lists, and use as an email merge field too, so it’s helpful to have anyway!)
 
 **Variations**
 
@@ -86,7 +86,7 @@ As currently written, you’d see the Campaign Id rather than the name in the re
 
 **Preparation**
 
-As the Event object comes with only a Date/Time field, I added a formula to show the value just as a Date field for the field that is summarized.
+> As the Event object comes with only a Date/Time field, I added a formula to show the value just as a Date field for the field that is summarized.
 
 **Variations**
 
