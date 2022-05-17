@@ -88,7 +88,7 @@ Amanda Styles, [Traction on Demand](https://www.tractionondemand.com/)
 
 # Campaign: Total Amount Won from Opportunity Record Type or Lead Source
 
-**Description:**
+**Description**
  > These are two variations for summarizing the total amount of a specific category of won Opportunities on a Campaign record.  The first is for a specific Record Type of 'Donation' (from Laurel Taylor), and the second is for Opportunities where the Lead Source is 'Web' (from Amy Utkan).
 
 **Objects, Fields, Relationships**
@@ -107,7 +107,7 @@ Amanda Styles, [Traction on Demand](https://www.tractionondemand.com/)
 | Calculation Mode | `Realtime` |
 | Schedule vs Child Trigger | `Child Trigger deployed` |
 
-**Variations:**
+**Variations**
 > Count Opportunities where a matching gift has been received ( Relationship Criteria: Matching_Gift_Status = ‘Received’, Aggregate Operation: `COUNT`)
 
 **Contributed By** Laurel Taylor, [Town Hall Seattle](https://townhallseattle.org/) _and_ Amy Utkan, [BRDPro](https://brdpro.com/)
