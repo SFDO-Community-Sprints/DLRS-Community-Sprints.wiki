@@ -30,7 +30,7 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 
 - Unpaid payment records, so you can see outstanding balance.
 
-**Contributed by** Jared Henning, [Salesforce.com](https://salesforce.com/)
+**Contributed By** Jared Henning, [Salesforce.com](https://salesforce.com/)
 
 # Opportunity: List GAU Allocations
 
@@ -55,14 +55,14 @@ This rollup example uses the [Nonprofit Success Pack (NPSP)](https://www.salesfo
 
 **Preparation**
 
-You’ll require a custom formula text field built on `npsp__Allocation__c` to display the name of the General Accounting Unit.
+> You’ll require a custom formula text field built on `npsp__Allocation__c` to display the name of the General Accounting Unit.
+>
+> This rollup requires test code to function correctly.
+>
+> Can also be run on a schedule.
 
-This rollup requires test code to function correctly.
-
-Can also be run on a schedule.
-
-**Contributed by** 
-Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/) and Maida Rider, [Jesuit Refugee Service](https://jrsusa.org/)
+**Contributed By** 
+Rachel Sinex, [Pedal Lucid](https://www.pedallucid.com/) _and_ Maida Rider, [Jesuit Refugee Service](https://jrsusa.org/)
 
 # Contact: Sum of won Tribute Gifts
 **Description**
@@ -134,7 +134,7 @@ Amanda Styles, [Traction on Demand](https://www.tractionondemand.com/)
 
 **Preparation**
 
-Because NPSP, I had to do some hunting for [test code in GitHub](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries/issues/490)
+> Because NPSP, I had to do some hunting for [test code in GitHub](https://github.com/SFDO-Community/declarative-lookup-rollup-summaries/issues/490)
 
 **Contributed By**
 Marc Baizman, [Salesforce.com](https://www.salesforce.com/)
