@@ -22,13 +22,13 @@
 
 **Preparation**
 
-No special preparation required.  `N_Fiscal_Years_Ago` is a formula field that displays the current fiscal year.
+> No special preparation required.  `N_Fiscal_Years_Ago` is a formula field that displays the current fiscal year.
 
 **Variations**
 
-Additional versions of this roll-up can be configured to show a count of applications last year, two years ago, etc.
+- Additional versions of this roll-up can be configured to show a count of applications last year, two years ago, etc.
 
-**Contributed by** Michael Kolodner, [Kolodner.com LLC](https://kolodner.com/) for client: [The Academy Group](https://theacademygroup.com/)
+**Contributed By** Michael Kolodner, [Kolodner.com LLC](https://kolodner.com/) for client: [The Academy Group](https://theacademygroup.com/)
 
 # Contact: Current Traction Rec Membership Type
 
@@ -52,14 +52,14 @@ Additional versions of this roll-up can be configured to show a count of applica
 
 **Variations**
 
-Membership Start Date (using a MAX operation) & Membership Status (using LAST, sorted by Start Date) are defined in similar ways.  
+- Membership Start Date (using a MAX operation) & Membership Status (using LAST, sorted by Start Date) are defined in similar ways.  
 
 **Contributed By**
 John McInnes, [Traction Rec, Uncommon Purpose](http://www.uncommonpurpose.com)
 
 # Contact: Authorized Pickup Contacts
 
-**Description:**
+**Description**
 
 > We often need to see a list of key contacts (authorized to pick up students) - in a short field on the student Contact record to review in one place.  Using the concatenate operator can list all of this information in one field.  The child objects here are part of a managed package called [Traction Rec](https://appexchange.salesforce.com/listingDetail?listingId=a0N3A00000FYE1kUAH&msclkid=5bfeec30cbe311ec88624bc25754db7d)
 
