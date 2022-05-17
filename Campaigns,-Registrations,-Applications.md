@@ -96,7 +96,7 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 
 **Contributed by** Caroline Renard, [Data Geeks Lab](https://www.datageekslab.com)
 
-# Contact-Current Program Engagement Status
+# Contact: Current Program Engagement Status
 
 **Description:**
 > Shows the current status of a program engagement (or any object that may have an open and closed option). Multiple other use cases for this rollup as this function will work with any field.
@@ -126,4 +126,4 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 **Contributed By**
 Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
 
-<!-- Kathy Waterworth 05/05/2022  Email: heath.parks@northpeak.com →
+<!-- Kathy Waterworth 05/05/2022  Email: heath.parks@northpeak.com -->
