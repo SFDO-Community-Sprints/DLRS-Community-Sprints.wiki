@@ -1,6 +1,6 @@
 # Contact: Count Campaign Memberships
 
-**Description:**
+**Description**
 > Counts the number of campaigns a contact has been involved in. This is not possible with a standard rollup summary field because you can't create one on Contact record to summarize Campaign Member records.
 
 **Objects, Fields, Relationships**
