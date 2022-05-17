@@ -24,7 +24,7 @@
 
 - For a count of awarded applications only, add a criteria of Funding Request Status = Awarded.
 
-**Contributed by** Serkan Bilgi, [Traction on Demand](https://www.tractionondemand.com/)
+**Contributed By** Serkan Bilgi, [Traction on Demand](https://www.tractionondemand.com/)
 
 # FundingProgram: Sum of Recommended Amount
 
@@ -52,11 +52,11 @@
 
 - For the sum of dollars awarded, change the Field to Aggregate to: `outfunds__Awarded_Amount__c`
 
-**Contributed by** Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
+**Contributed By** Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
 # Account: Sum of Awarded Grants
 
-**Description:**
+**Description**
 
 > Calculates total dollars awarded to an Applying Organization in the Outbound Funds package.  The rollup uses the Awarded Amount field on Funding Request, so that the total can be shown on the Applying Organization (Account) record.
 
@@ -76,17 +76,17 @@
 | Calculation Mode | `Realtime`
 | Schedule vs Child Trigger | `Child Trigger deployed`
 
-**Variations:**
+**Variations**
 
 - Use the sum of Requested Amount to show how much an organization has applied for, as well as how much they’ve been awarded (in this case, the SOQL query would be: outfunds__Requested_Amount__c > 0 AND outfunds__Awarded_Amount__c = 0)
 - Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
 
-**Contributor:**
+**Contributed By**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
 # Account: Largest Grant Received
 
-**Description:**
+**Description**
 
 > Shows the largest amount awarded to an Applying Organization (Account).
 
@@ -104,17 +104,17 @@ Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 | Calculation Mode | `Realtime`
 | Schedule vs Child Trigger | `Child Trigger deployed`
 
-**Variations:**
+**Variations**
 
 - Use MIN as the Aggregate to show the smallest grant.
 - Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
 
-**Contributor:**
+**Contributed By**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
 # Account: Last Grant Received
 
-**Description:**
+**Description**
 
 > Shows the last or most recent amount awarded to an Applying Organization (Account).
 
@@ -132,12 +132,12 @@ Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 | Calculation Mode | `Realtime`
 | Schedule vs Child Trigger | `Child Trigger deployed`
 
-**Variations:**
+**Variations**
 
 - Use MIN as the Aggregate to show the date of the first grant.
 - Use Application Date instead of Awarded Date to show when an organization first or most recently applied for a grant.
 - Substitute Applying Organization with Applying Contact to show the same summaries on a Contact record.
 
-**Contributor:**
+**Contributed By**
 Sheri Gurock, [The Beker Foundation](https://thebekerfoundation.org/)
 
