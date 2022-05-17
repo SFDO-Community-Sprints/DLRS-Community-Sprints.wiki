@@ -19,7 +19,7 @@
 | Calculation Mode | `Realtime` |
 | Schedule vs Child Trigger | `Child Trigger deployed` |
 
-**Variations:**
+**Variations**
 - You could count only the number of "responded" statuses using SOQL criteria "HasResponded = true"
 - If your org standardizes campaign member status options, you could also make counts of memberships in various statuses.
 - You could also count specific types of Campaigns, by adding criteria for Campaign Type.
@@ -98,7 +98,7 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 
 # Contact: Current Program Engagement Status
 
-**Description:**
+**Description**
 > Shows the current status of a program engagement (or any object that may have an open and closed option). Multiple other use cases for this rollup as this function will work with any field.
 
 **Objects, Fields, Relationships**
@@ -117,11 +117,11 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 | Calculation Mode | `Realtime` |
 | Schedule vs Child Trigger | `Child Trigger deployed` |
 
-**Any test code or other preparations needed:**
+**Preparation**
 > I have also scheduled the rollup to run nightly if a child record was deleted for some reason.  
 
-**Variations:**
-> Multiple use cases when you want to display the first or last of something on the main contact page (or any other parent page), helps with ease of reporting and having some check and balances as well as adding guardrails into automation or new record creation, etc
+**Variations**
+- Multiple use cases when you want to display the first or last of something on the main contact page (or any other parent page), helps with ease of reporting and having some check and balances as well as adding guardrails into automation or new record creation, etc
 
 **Contributed By**
 Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
@@ -130,7 +130,7 @@ Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
 
 # Contact: List of Years Engaged in Programs
 
-**Description:**
+**Description**
 > Rollup that displays the calendar year(s) in which a person engaged in services.  For organizations that offer long term programs, people often engage and disengage, so this rollup shows in which years a person engaged with the services.  But this could be applied to any situation where a constituent engages on a yearly basis.
 >
 > A pre-work for this is to create a custom formula text field on the child object to display the value of the calendar (or fiscal) year from the engagement date field.
@@ -151,21 +151,18 @@ Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
 | Concatenate Delimiter | comma “,” or semicolon “;” to separate the years |
 | Calculation Mode | `Realtime or Process Bulder`|
 | Schedule vs Child Trigger | `Child Trigger deployed for Realtime`|
-  
-Child Trigger (if using realtime)
 
-**Any test code or other preparations needed:**
+**Preparation**
 > You will need a custom text formula to extract the year from the application date or service engagement date on the child object.
 >
 >You will also need to use the Concatenate Delimiter field and use “,” or “; “ to separate each year.
 
-**Variations:**
-> This can be used in any situation where you want to roll up and display multiple text values from a child object.
->
->This rollup would work well as a nightly or even weekly scheduled calculation, as well as in realtime.
+**Variations**
+- This can be used in any situation where you want to roll up and display multiple text values from a child object.
+- This rollup would work well as a nightly or even weekly scheduled calculation, as well as in realtime.
 
 **Contributed By**
 Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
 
-<!-- Edited by Jillian Nii 05/05/2022 →
+<!-- Edited by Jillian Nii 05/05/2022 -->
 
