@@ -19,9 +19,9 @@
 | Calculation Mode | `Realtime`|
 | Schedule vs Child Trigger | `Child Trigger deployed` |
 
-**Any test code or other preparations needed**
+**Preparation**
 
-Customize `npe5__Role__c` (Role on Affiliation) to include Board Member or any other roles you want to roll up to the Contact.
+> Customize `npe5__Role__c` (Role on Affiliation) to include Board Member or any other roles you want to roll up to the Contact.
 
 **Variations**
 
@@ -29,7 +29,7 @@ Customize `npe5__Role__c` (Role on Affiliation) to include Board Member or any o
 
 - You could also have a checkbox formula field on the contact object for easy reporting. If the rollup value >=1, then the checkbox is checked (true), meaning they are a board member. If the rollup is 0, then the checkbox is unchecked (false).
 
-**Contributed by** Hua Ping Tan, [Belmar Consulting Group](https://www.belmar.ca/)
+**Contributed By** Hua Ping Tan, [Belmar Consulting Group](https://www.belmar.ca/)
 
 # Contact: Count Relationships to Accounts
 
@@ -53,9 +53,9 @@ Customize `npe5__Role__c` (Role on Affiliation) to include Board Member or any o
 | Calculation Mode |`Realtime`
 | Schedule vs Child Trigger | `Child Trigger deployed`
 
-**Any test code or other preparations needed:**
+**Preparation**
 
-It took me a little while to realize the field I needed to summarize was Id. Normally for the Count function with DLRS I summarize “Name” but AccountContactRelation doesn’t have a name field!
+> It took me a little while to realize the field I needed to summarize was Id. Normally for the Count function with DLRS I summarize “Name” but AccountContactRelation doesn’t have a name field!
 
 **Contributed By**
 Sarah Pilzer, [Country Dance & Song Society](https://www.cdss.org/)
@@ -103,9 +103,8 @@ Michael Kolodner, for client: [Clean Air Council](https://cleanair.org/)
 | Calculation Mode | `Scheduled`
 | Schedule vs Child Trigger | `Run on a schedule`
 
-**Any test code or other preparations needed:**
-
-I think I would do an incremental scheduled batch if I did this again.
+**Preparation**
+> I think I would do an incremental scheduled batch if I did this again.
 
 **Contributed By**
 Amanda Styles, [Traction on Demand](https://www.tractionondemand.com/)
