@@ -16,8 +16,8 @@
 | Order By Field | n/a |
 | Aggregate Operation | `COUNT` |
 | Aggregate Result Field |  `DLRS_CampaignMemberships__c` |
-| Calculation Mode | `Realtime`
-| Schedule vs Child Trigger | `Child Trigger deployed`
+| Calculation Mode | `Realtime` |
+| Schedule vs Child Trigger | `Child Trigger deployed` |
 
 **Variations:**
 - You could count only the number of "responded" statuses using SOQL criteria "HasResponded = true"
@@ -81,7 +81,7 @@ As currently written, you’d see the Campaign Id rather than the name in the re
 | Order By Field | n/a |
 | Aggregate Operation | `MIN` |
 | Aggregate Result Field |  `DLRS_First_Purchased_Event_Date__c` |
-| Calculation Mode | `Process Builder`
+| Calculation Mode | `Process Builder` |
 | Schedule vs Child Trigger | Run on a schedule every morning at 5am, and don’t deploy the Child Trigger (since there are a lot of other triggers involved in a ticket purchase).  It seems to be fine to have this field updated once a day, as it is mostly used in annual reports. |
 
 **Preparation**
@@ -114,8 +114,8 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 | Order By Field | `CreatedDate` |
 | Aggregate Operation | `LAST` |
 | Aggregate Result Field |  `Current_PE_Status__c` |
-| Calculation Mode | `Realtime`
-| Schedule vs Child Trigger | `Child Trigger deployed`
+| Calculation Mode | `Realtime` |
+| Schedule vs Child Trigger | `Child Trigger deployed` |
 
 **Any test code or other preparations needed:**
 > I have also scheduled the rollup to run nightly if a child record was deleted for some reason.  
@@ -127,3 +127,45 @@ As the Event object comes with only a Date/Time field, I added a formula to show
 Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
 
 <!-- Kathy Waterworth 05/05/2022  Email: heath.parks@northpeak.com -->
+
+# Contact: List of Years Engaged in Programs
+
+**Description:**
+> Rollup that displays the calendar year(s) in which a person engaged in services.  For organizations that offer long term programs, people often engage and disengage, so this rollup shows in which years a person engaged with the services.  But this could be applied to any situation where a constituent engages on a yearly basis.
+>
+> A pre-work for this is to create a custom formula text field on the child object to display the value of the calendar (or fiscal) year from the engagement date field.
+
+**Objects, Fields, Relationships**
+
+| Fields | Description |
+| ------- | -------- |
+| Parent Object | `Contact` |
+| Child Object | `Program_Engagement__c` |
+| Relationship Field |`Member__c` (this is the contact lookup) |
+| Relationship Criteria (SOQL Query) | n/a |
+| Relationship Criteria Fields | n/a |
+| Field to Aggregate |`Engagement_Year__c` |
+| Order By Field | `Engagement_Date__c` |
+| Aggregate Operation | `CONCATENATE DISTINCT` |
+| Aggregate Result Field |  `DLRS_Engagement_Year_s__c` |
+| Concatenate Delimiter | comma “,” or semicolon “;” to separate the years |
+| Calculation Mode | `Realtime or Process Bulder`|
+| Schedule vs Child Trigger | `Child Trigger deployed for Realtime`|
+  
+Child Trigger (if using realtime)
+
+**Any test code or other preparations needed:**
+> You will need a custom text formula to extract the year from the application date or service engagement date on the child object.
+>
+>You will also need to use the Concatenate Delimiter field and use “,” or “; “ to separate each year.
+
+**Variations:**
+> This can be used in any situation where you want to roll up and display multiple text values from a child object.
+>
+>This rollup would work well as a nightly or even weekly scheduled calculation, as well as in realtime.
+
+**Contributed By**
+Heath Parks, [North Peak Solutions](https://www.northpeak.com/)
+
+<!-- Edited by Jillian Nii 05/05/2022 →
+
